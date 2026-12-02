@@ -6,7 +6,9 @@
 <title>Let's Baba</title>
 <meta name="description" content="Presença, potes, times e resultados do baba.">
 <meta name="theme-color" content="#0F4F33">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://script.google.com">
+  <link rel="preconnect" href="https://script.googleusercontent.com">
+  <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -32,7 +34,7 @@
   var APP = 'https://script.google.com/macros/s/AKfycbztNcvV0wwy0Ci0Pj_qR-DGXDsJ-XumIsvdH4zAWiiGEUciIOoFKWb7zxNVuNwvzl1ffA/exec';
   var frame = document.getElementById('app');
   frame.src = APP + location.search;
-  frame.addEventListener('load', function () { setTimeout(function () { document.getElementById('splash').className = 'saiu'; }, 900); });
+  frame.addEventListener('load', function () { setTimeout(function () { document.getElementById('splash').className = 'saiu'; }, 300); });
   setTimeout(function () { document.getElementById('splash').className = 'saiu'; }, 8000);
 
   // Ponte do login: guarda o acesso nesta página, porque alguns celulares apagam o que fica dentro do Google
